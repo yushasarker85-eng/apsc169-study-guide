@@ -1,1 +1,0 @@
-# apsc169-study-guide
